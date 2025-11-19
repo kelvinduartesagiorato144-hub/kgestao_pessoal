@@ -1,0 +1,33 @@
+name: Deploy Financeiro Web
+
+on:
+  push:
+    branches: [ main, master ]
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do codigo
+        uses: actions/checkout@v3
+
+      - name: Instalar Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          
+      - name: Baixar Dependencias
+        run: flutter pub get
+
+      # LINHA CORRIGIDA com o nome do seu repositório!
+      - name: Build Web
+        run: flutter build web --release --base-href "/kgestao_pessoal/"
+
+      - name: Publicar no GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build/web

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+	<!-- Nome do app exibido no iPhone -->
+	<key>CFBundleDisplayName</key>
+	<string>KGestão</string>
+
+	<!-- Identificação e versão -->
+	<key>CFBundleIdentifier</key>
+	<string>com.kelvin.kgestao</string>
+	<key>CFBundleName</key>
+	<string>KGestao</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+
+	<!-- Tela inicial -->
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+
+	<!-- Orientações de tela -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+
+	<!-- Permite que o app acesse a internet (para atualizações, APIs, etc.) -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+
+	<!-- Permissões genéricas (adapte conforme o app crescer) -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>O KGestão precisa acessar a galeria caso queira adicionar imagens aos lançamentos.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>O KGestão pode precisar usar a câmera para capturar comprovantes.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>O app salva dados localmente no dispositivo.</string>
+
+	<!-- Suporte a input indireto (trackpad/mouse no iPad) -->
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+
+	<!-- Evita travamentos de animações -->
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+
+</dict>
+</plist>
